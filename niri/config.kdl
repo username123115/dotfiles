@@ -290,6 +290,8 @@ layout {
 // This line starts waybar, a commonly used bar for Wayland compositors.
 spawn-at-startup "waybar"
 spawn-at-startup "sh" "-lc" "wl-paste --watch cliphist store &"
+spawn-at-startup "elephant"
+spawn-at-startup "walker" "--gapplication-service"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -394,6 +396,8 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     //Mod+T hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
+
+	Alt+Tab { spawn "walker"; }
 
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
 	Mod+P hotkey-overlay-title="Scratch keepassxc" { spawn "sh" "-lc" "~/.config/niri/scripts/scratch.sh org.keepassxc.KeePassXC"; }
