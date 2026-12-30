@@ -57,6 +57,7 @@ vim.lsp.config('emmet_ls', {
 })
 
 vim.lsp.config('rust_analyzer', {
+	cmd = { vim.fn.expand('~/.nix-profile/bin/rust-analyzer') },
 	capabilities = capabilities
 })
 
